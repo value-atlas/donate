@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <meta name="description" content="Soutenez Atlas et contribuez à faire grandir le projet.">
+  <title>Soutenir Atlas</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101217;--panel:#191e28;--text:#f4f6fb;--muted:#aab3c2;--blue:#6da4ff;--line:rgba(255,255,255,.11)}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,rgba(62,115,214,.24),transparent 52%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit}
+    .wrap{width:min(920px,calc(100% - 36px));margin:auto;padding:28px 0 42px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:11px;font-size:19px;font-weight:700;letter-spacing:-.03em}
+    .mark{display:grid;place-items:center;width:39px;height:39px;border-radius:13px;background:linear-gradient(145deg,#78aaff,#427be0);color:#101827;font-size:24px}
+    .back{font-size:14px;color:var(--muted);text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:999px}
+    .back:hover{color:var(--text);border-color:rgba(255,255,255,.28)}
+    main{padding:clamp(64px,12vh,116px) 0 56px;text-align:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:#b9d1ff;background:rgba(92,145,240,.12);border:1px solid rgba(120,169,255,.22);border-radius:999px;padding:8px 13px;font-size:12px;font-weight:650;letter-spacing:.08em;text-transform:uppercase}
+    h1{font-size:clamp(38px,7vw,68px);line-height:1.04;letter-spacing:-.055em;margin:24px auto 18px;max-width:760px}
+    h1 span{color:var(--blue)}
+    .lead{max-width:620px;margin:0 auto;color:var(--muted);font-size:clamp(16px,2.4vw,19px);line-height:1.7}
+    .card{max-width:620px;margin:42px auto 0;padding:clamp(23px,5vw,36px);background:linear-gradient(160deg,rgba(30,38,53,.96),rgba(22,27,37,.96));border:1px solid var(--line);border-radius:25px;box-shadow:0 24px 80px rgba(0,0,0,.24);text-align:left}
+    .card-top{display:flex;align-items:center;gap:13px;margin-bottom:14px}
+    .heart{width:44px;height:44px;display:grid;place-items:center;border-radius:15px;background:rgba(109,164,255,.13);color:#9fc2ff;font-size:23px}
+    h2{font-size:20px;margin:0;letter-spacing:-.025em}
+    .card p{color:var(--muted);line-height:1.7;margin:0}
+    .notice{margin-top:22px;padding:15px 16px;border:1px solid rgba(255,197,105,.24);background:rgba(255,197,105,.07);border-radius:14px;color:#f3d7a7;font-size:14px;line-height:1.6}
+    .notice strong{color:#ffe2ae}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+    .button{display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:0 19px;border-radius:13px;text-decoration:none;font-weight:650;font-size:14px}
+    .primary{background:#4385f5;color:#071326;box-shadow:0 7px 22px rgba(67,133,245,.2)}
+    .secondary{border:1px solid var(--line);color:#e5eaf3}
+    footer{text-align:center;border-top:1px solid var(--line);padding-top:22px;color:#7f8999;font-size:12px;line-height:1.7}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,920px);padding-top:18px}.back{font-size:12px;padding:9px 11px}main{padding-top:70px}.actions{flex-direction:column}.button{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="https://value-atlas.github.io/atlas/" aria-label="Atlas, accueil">
+        <span class="mark" aria-hidden="true">✦</span><span>Atlas</span>
+      </a>
+      <a class="back" href="https://value-atlas.github.io/atlas/">← Retour à Atlas</a>
+    </header>
+    <main>
+      <div class="eyebrow"><span aria-hidden="true">♡</span> Soutenir le projet</div>
+      <h1>Faisons grandir <span>Atlas</span>.</h1>
+      <p class="lead">Atlas est un projet qui évolue grâce aux personnes qui l’utilisent et l’encouragent. Merci de prendre le temps de découvrir la page de soutien.</p>
+      <section class="card" aria-labelledby="support-title">
+        <div class="card-top">
+          <div class="heart" aria-hidden="true">♡</div>
+          <h2 id="support-title">Merci pour ton soutien</h2>
+        </div>
+        <p>Chaque encouragement compte et aide à faire connaître le projet. Les informations concernant les moyens de contribution seront publiées ici lorsqu’ils seront prêts.</p>
+        <div class="notice"><strong>Les contributions ne sont pas encore ouvertes.</strong><br>Aucun paiement n’est demandé sur cette page pour le moment. Reviens bientôt pour connaître les modalités officielles.</div>
+        <div class="actions">
+          <a class="button primary" href="https://value-atlas.github.io/atlas/">Découvrir Atlas</a>
+          <a class="button secondary" href="https://github.com/value-atlas/donate">Voir le projet sur GitHub</a>
+        </div>
+      </section>
+    </main>
+    <footer>© <span id="year"></span> Atlas · Merci de soutenir le projet.<br>Cette page ne collecte actuellement aucune information bancaire.</footer>
+  </div>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
