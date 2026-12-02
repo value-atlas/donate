@@ -29,6 +29,9 @@
     .card p{color:var(--muted);line-height:1.7;margin:0}
     .notice{margin-top:22px;padding:15px 16px;border:1px solid rgba(255,197,105,.24);background:rgba(255,197,105,.07);border-radius:14px;color:#f3d7a7;font-size:14px;line-height:1.6}
     .notice strong{color:#ffe2ae}
+    .bank-section{margin-top:24px;padding:20px;border:1px solid rgba(109,164,255,.2);background:rgba(109,164,255,.06);border-radius:16px}
+    .bank-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+    .bank-tag{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#b9d1ff;border:1px solid rgba(120,169,255,.25);border-radius:999px;padding:5px 9px}
     .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
     .button{display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:0 19px;border-radius:13px;text-decoration:none;font-weight:650;font-size:14px}
     .primary{background:#4385f5;color:#071326;box-shadow:0 7px 22px rgba(67,133,245,.2)}
@@ -56,10 +59,10 @@
         </div>
         <p>Chaque encouragement compte et contribue à faire connaître le projet. Nous vous communiquerons ici les modalités de contribution dès qu’elles seront prêtes.</p>
         <div class="notice"><strong>Les contributions ne sont pas encore ouvertes.</strong><br>Aucun paiement n’est demandé sur cette page pour le moment. Les modalités officielles seront publiées après vérification.</div>
-        <div style="margin-top:22px;padding-top:20px;border-top:1px solid var(--line)">
-          <h2 style="font-size:17px;margin:0 0 9px">Don par virement bancaire</h2>
-          <p>Le virement bancaire est prévu comme moyen de soutien. Les coordonnées bancaires seront affichées ici uniquement après vérification et validation par le titulaire du compte et un adulte responsable. Merci de votre compréhension.</p>
-        </div>
+        <section class="bank-section" aria-labelledby="bank-title">
+          <div class="bank-heading"><h2 id="bank-title" style="font-size:17px">Don par virement bancaire</h2><span class="bank-tag">Prévu</span></div>
+          <p>Le virement bancaire est prévu comme moyen de soutien pour Atlas. Les informations nécessaires seront publiées sur cette page lorsque les modalités auront été vérifiées et validées. Pour le moment, aucun virement ne doit être effectué.</p>
+        </section>
         <div class="actions">
           <a class="button primary" href="https://value-atlas.github.io/atlas/">Découvrir Atlas</a>
           <a class="button secondary" href="https://github.com/value-atlas/donate">Voir le projet sur GitHub</a>
